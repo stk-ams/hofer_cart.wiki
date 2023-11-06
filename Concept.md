@@ -12,9 +12,7 @@ Meet Julia, a frequent shopper at Hofer. She juggles between her work and home r
 - Remembering what she needs to buy.  
 - Navigating through the store to find products quickly.
 - Managing and updating her shopping list.
-![This_AI-generated_woman_does_not_exist 1](https://github.com/stk-ams/hofer_cart/assets/18614130/1a881c87-2064-4224-ab6f-660fca195643)
-
-![This_AI-generated_woman_does_not_exist 1](https://github.com/stk-ams/hofer_cart/assets/18614130/d5fabb54-4136-4f9c-98ee-23f783debe3a)
+![This_AI-generated_woman_does_not_exist 1](https://github.com/stk-ams/hofer_cart/assets/18614130/37faa70e-b83f-4d2d-a5cb-24cee0d40438)
 [https://commons.m.wikimedia.org/wiki/File:This_AI-generated_woman_does_not_exist.png](https://commons.m.wikimedia.org/wiki/File:This_AI-generated_woman_does_not_exist.png)
 
 
