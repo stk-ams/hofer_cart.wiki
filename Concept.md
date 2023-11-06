@@ -14,6 +14,7 @@ Meet Julia, a frequent shopper at Hofer. She juggles between her work and home r
 - Managing and updating her shopping list.
 
 ![This_AI-generated_woman_does_not_exist 1](https://github.com/stk-ams/hofer_cart/assets/18614130/37faa70e-b83f-4d2d-a5cb-24cee0d40438)
+
 [https://commons.m.wikimedia.org/wiki/File:This_AI-generated_woman_does_not_exist.png](https://commons.m.wikimedia.org/wiki/File:This_AI-generated_woman_does_not_exist.png)
 
 
